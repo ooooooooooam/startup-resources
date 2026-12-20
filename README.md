@@ -16,8 +16,13 @@ These movies are inspiring
 These blog posts must be read
 
 [Billionaires Build](https://paulgraham.com/ace.html)
+
 [Do Things that Don't Scale](https://paulgraham.com/ds.html)
+
 [Startup = Growth](https://paulgraham.com/growth.html)
+
 [What Startups Are Really Like](https://paulgraham.com/really.html)
+
 [Startups in 13 Sentences](https://paulgraham.com/13sentences.html)
+
 [How to Get Startup Ideas](https://paulgraham.com/startupideas.html)
