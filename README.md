@@ -21,6 +21,12 @@ And these YouTube videos are worth watching
 
 [Competition is for losers](https://www.youtube.com/watch?v=5_0dVHMpJlo)
 
+[How to Launch (Again and Again)](https://www.youtube.com/watch?v=3xU050kMbHM)
+
+[Building Product](https://www.youtube.com/watch?v=C27RVio2rOs&pp=ugUEEgJlbg%3D%3D)
+
+[How to Get Users and Grow](https://www.youtube.com/watch?v=T9ikpoF2GH0&pp=ugUEEgJlbg%3D%3D)
+
 These blog posts are useful
 
 [Billionaires Build](https://paulgraham.com/ace.html)
