@@ -13,7 +13,7 @@ These movies are inspiring
 
 <img src="https://m.media-amazon.com/images/M/MV5BMzExNDg0MDk1M15BMl5BanBnXkFtZTgwNzE1Mjg0MDI@._V1_.jpg" alt="Alt text description" width="100"> <img src="https://upload.wikimedia.org/wikipedia/en/8/8c/The_Social_Network_film_poster.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" alt="Alt text description" width="100">
 
-These blog posts must be read
+These blog posts are useful
 
 [Billionaires Build](https://paulgraham.com/ace.html)
 
@@ -26,3 +26,7 @@ These blog posts must be read
 [Startups in 13 Sentences](https://paulgraham.com/13sentences.html)
 
 [How to Get Startup Ideas](https://paulgraham.com/startupideas.html)
+
+[How People Get Rich Now](https://paulgraham.com/richnow.html)
+
+[How to Start Google](https://paulgraham.com/google.html)
