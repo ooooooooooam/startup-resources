@@ -1,4 +1,4 @@
-# startup-resources
+# Startup Resources
 Learn more about startups
 
 These are my favorite books of all time
