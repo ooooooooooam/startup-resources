@@ -30,3 +30,17 @@ These blog posts are useful
 [How People Get Rich Now](https://paulgraham.com/richnow.html)
 
 [How to Start Google](https://paulgraham.com/google.html)
+
+And then this podcast is amazing
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR66jO_1jji3LB3Oliwd1LRKJqAql85pYJA2SXghTkFsw&s=10" alt="Alt text description" width="100">
+
+And these YouTube videos are worth watching
+
+[Competition is for losers](https://www.youtube.com/watch?v=5_0dVHMpJlo)
+
+[How to Launch (Again and Again)](https://www.youtube.com/watch?v=3xU050kMbHM)
+
+[Building Product](https://www.youtube.com/watch?v=C27RVio2rOs&pp=ugUEEgJlbg%3D%3D)
+
+[How to Get Users and Grow](https://www.youtube.com/watch?v=T9ikpoF2GH0&pp=ugUEEgJlbg%3D%3D)
