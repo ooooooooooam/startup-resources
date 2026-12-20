@@ -3,7 +3,7 @@ Learn more about startups
 
 These are my favorite books of all time
 
-<img src="https://images.penguinrandomhouse.com/cover/9780804139298" alt="Alt text description" width="100"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQL2H1GZ6PIydp0lMKzPxrbfs1ilVOs1sSLdaglZzS4Hg&s=10" alt="Alt text description" width="100"> <img src="https://m.media-amazon.com/images/I/811Mr46-WyL._AC_UF1000,1000_QL80_.jpg" alt="Alt text description" width="100"> <img src="https://i.ebayimg.com/images/g/JToAAOSwpzdWqIX2/s-l640.jpg" alt="Alt text description" width="100"> <img src="https://m.media-amazon.com/images/I/61cI2A7RXcL._AC_UF1000,1000_QL80_.jpg" alt="Alt text description" width="100"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbHBhsA3u-WB3zhrx24qqvZYqrPPtMth_48U-0CBcERinHoo85h_dvKsA&s=10" alt="Alt text description" width="100"> <img src="https://m.media-amazon.com/images/I/91wWq3XL-6L._AC_UF1000,1000_QL80_.jpg" alt="Alt text description" width="100">
+<img src="https://images.penguinrandomhouse.com/cover/9780804139298" alt="Alt text description" width="100"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQL2H1GZ6PIydp0lMKzPxrbfs1ilVOs1sSLdaglZzS4Hg&s=10" alt="Alt text description" width="100"> <img src="https://m.media-amazon.com/images/I/811Mr46-WyL._AC_UF1000,1000_QL80_.jpg" alt="Alt text description" width="100"> <img src="https://i.ebayimg.com/images/g/JToAAOSwpzdWqIX2/s-l640.jpg" alt="Alt text description" width="100"> <img src="https://m.media-amazon.com/images/I/61cI2A7RXcL._AC_UF1000,1000_QL80_.jpg" alt="Alt text description" width="100"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbHBhsA3u-WB3zhrx24qqvZYqrPPtMth_48U-0CBcERinHoo85h_dvKsA&s=10" alt="Alt text description" width="100"> <img src="https://m.media-amazon.com/images/I/91wWq3XL-6L._AC_UF1000,1000_QL80_.jpg" alt="Alt text description" width="100"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRg0zgVnaJ7hAY719OQyjwLHRsSMFV8xlDoPmG3p25N8RnWvGVfNFYiYHnr&s=10" alt="Alt text description" width="100">
 
 These are legendary TV series
 
@@ -12,3 +12,12 @@ These are legendary TV series
 These movies are inspiring
 
 <img src="https://m.media-amazon.com/images/M/MV5BMzExNDg0MDk1M15BMl5BanBnXkFtZTgwNzE1Mjg0MDI@._V1_.jpg" alt="Alt text description" width="100"> <img src="https://upload.wikimedia.org/wikipedia/en/8/8c/The_Social_Network_film_poster.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" alt="Alt text description" width="100">
+
+These blog posts must be read
+
+[Billionaires Build](https://paulgraham.com/ace.html)
+[Do Things that Don't Scale](https://paulgraham.com/ds.html)
+[Startup = Growth](https://paulgraham.com/growth.html)
+[What Startups Are Really Like](https://paulgraham.com/really.html)
+[Startups in 13 Sentences](https://paulgraham.com/13sentences.html)
+[How to Get Startup Ideas](https://paulgraham.com/startupideas.html)
