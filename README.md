@@ -11,7 +11,7 @@ These are legendary TV series
 
 These movies are inspiring
 
-<img src="https://m.media-amazon.com/images/M/MV5BMzExNDg0MDk1M15BMl5BanBnXkFtZTgwNzE1Mjg0MDI@._V1_.jpg" alt="Alt text description" width="100"> <img src="https://upload.wikimedia.org/wikipedia/en/8/8c/The_Social_Network_film_poster.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" alt="Alt text description" width="100">
+<img src="https://m.media-amazon.com/images/M/MV5BMzExNDg0MDk1M15BMl5BanBnXkFtZTgwNzE1Mjg0MDI@._V1_.jpg" alt="Alt text description" width="100"> <img src="https://upload.wikimedia.org/wikipedia/en/8/8c/The_Social_Network_film_poster.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" alt="Alt text description" width="100"> <img src="https://www.movieposters.com/cdn/shop/products/14011b7f1adb861b31f1f017af437b59_15932a76-9944-4d28-a7eb-1a476faa94ed_1024x1024.jpg?v=1762499825" alt="Alt text description" width="100">
 
 These podcasts are amazing
 
