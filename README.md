@@ -13,9 +13,9 @@ These movies are inspiring
 
 <img src="https://m.media-amazon.com/images/M/MV5BMzExNDg0MDk1M15BMl5BanBnXkFtZTgwNzE1Mjg0MDI@._V1_.jpg" alt="Alt text description" width="100"> <img src="https://upload.wikimedia.org/wikipedia/en/8/8c/The_Social_Network_film_poster.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" alt="Alt text description" width="100">
 
-This podcast is amazing
+These podcasts are amazing
 
-<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR66jO_1jji3LB3Oliwd1LRKJqAql85pYJA2SXghTkFsw&s=10" alt="Alt text description" width="100">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR66jO_1jji3LB3Oliwd1LRKJqAql85pYJA2SXghTkFsw&s=10" alt="Alt text description" width="100"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxY9YfiVu2d6gsr_EiqPRvz9om0uCT5jHNcZDlVEiLTQ&s=10" alt="Alt text description" width="100">
 
 These YouTube videos are worth watching
 
